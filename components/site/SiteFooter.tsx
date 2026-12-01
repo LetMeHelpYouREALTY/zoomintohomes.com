@@ -1,6 +1,7 @@
 import Link from "next/link";
-import AgentPortrait from "@/components/site/AgentPortrait";
 import CalendlyButton from "@/components/calendly/CalendlyButton";
+import AgentPortrait from "@/components/site/AgentPortrait";
+import CrawlIndex from "@/components/site/CrawlIndex";
 import PlatformProfileLinks from "@/components/site/PlatformProfileLinks";
 import { brandCopy } from "@/content/brand";
 import { helpNav, siteIdentity } from "@/content/site";
@@ -62,7 +63,8 @@ export default function SiteFooter() {
               <p>
                 <strong>Dr. Jan Duffy</strong>
                 <br />
-                Berkshire Hathaway HomeServices Nevada Properties since September 2008 · License S.0197614.LLC
+                Berkshire Hathaway HomeServices Nevada Properties since
+                September 2008 · License S.0197614.LLC
               </p>
             </div>
           </div>
@@ -78,7 +80,9 @@ export default function SiteFooter() {
             {siteIdentity.email ? (
               <>
                 <br />
-                <a href={`mailto:${siteIdentity.email}`}>{siteIdentity.email}</a>
+                <a href={`mailto:${siteIdentity.email}`}>
+                  {siteIdentity.email}
+                </a>
               </>
             ) : null}
           </p>
@@ -99,6 +103,7 @@ export default function SiteFooter() {
           {" · "}
           <a href="#schedule">Schedule</a>
         </p>
+        <CrawlIndex placement="footer" />
         <PlatformProfileLinks />
 
         <p className="eho">

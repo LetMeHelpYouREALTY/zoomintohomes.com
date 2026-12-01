@@ -20,6 +20,7 @@ import { pageImages } from "./page-images";
 import { pageSeoEnhance } from "./seo-enhance";
 import { resoAccessibilityFeatures } from "./reso-features";
 import { pageMeta, siteIdentity } from "./site";
+import { crawlIndexGroups } from "./crawl-index";
 import { brandCopy } from "./brand";
 import { pageHeroByPath } from "./page-heroes";
 
@@ -62,6 +63,7 @@ export function collectContentStrings(): string[] {
   walk(pageImages, strings);
   walk(pageSeoEnhance, strings);
   walk(pageHeroByPath, strings);
+  walk(crawlIndexGroups, strings);
   walk(clarkCountyVeteranExemptions, strings);
   walk(sampleFeatureSheet, strings);
   return strings.filter((value) => value.length > 0);

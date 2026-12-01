@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import CrawlIndex from "@/components/site/CrawlIndex";
 import HeadingImage from "@/components/site/HeadingImage";
 import JsonLd from "@/components/site/JsonLd";
 import RoutePageHero from "@/components/site/RoutePageHero";
@@ -35,6 +36,7 @@ export default function ContactPage() {
           <HeadingImage key={image.id} image={image} />
         ))}
       </div>
+      <CrawlIndex placement="article" />
       <PageSeoSections
         page="contact"
         slot="closing"

@@ -4,6 +4,7 @@ import { pageImages } from "@/content/page-images";
 import { pageSeoEnhance } from "@/content/seo-enhance";
 import { homeCopy, contactCopy } from "@/content/pages";
 import { pageHeroByPath } from "@/content/page-heroes";
+import { crawlIndexLinks, discoveredNotIndexedPaths } from "@/content/crawl-index";
 import { pageMeta, siteIdentity } from "@/content/site";
 import {
   buyerSellerJargonHits,
@@ -16,7 +17,12 @@ import {
 } from "@/lib/images";
 import { isLeftoverSocialUrl } from "@/content/platform-profiles";
 import { buildOrganizationSchemas } from "@/lib/schema";
-import { indexablePaths, SITE_HOST, SITE_ORIGIN } from "@/lib/site-url";
+import {
+  indexablePaths,
+  SITEMAP_LAST_MODIFIED,
+  SITE_HOST,
+  SITE_ORIGIN,
+} from "@/lib/site-url";
 
 export type AuditFinding = {
   severity: "error" | "warning";
@@ -345,6 +351,54 @@ export function auditSeoAndSchema(): AuditFinding[] {
       area: "seo",
       message: `sitemap has ${indexablePaths.length} paths, expected 22`,
     });
+  }
+  if (Number.isNaN(Date.parse(SITEMAP_LAST_MODIFIED))) {
+    findings.push({
+      severity: "error",
+      area: "seo",
+      message: `sitemap lastmod is not a date: ${SITEMAP_LAST_MODIFIED}`,
+    });
+  }
+  const sitemapSource = readFileSync(join(process.cwd(), "app/sitemap.ts"), "utf8");
+  if (!sitemapSource.includes("SITEMAP_LAST_MODIFIED") || /new Date\(\)/.test(sitemapSource)) {
+    findings.push({
+      severity: "error",
+      area: "seo",
+      message: "sitemap lastmod must use SITEMAP_LAST_MODIFIED, not new Date()",
+    });
+  }
+  const indexed = new Set<string>(indexablePaths);
+  const linked = new Set(crawlIndexLinks.map((link) => link.href));
+  if (linked.size !== discoveredNotIndexedPaths.length) {
+    findings.push({
+      severity: "error",
+      area: "seo",
+      message: `guide index has ${linked.size} URLs, expected ${discoveredNotIndexedPaths.length}`,
+    });
+  }
+  for (const path of discoveredNotIndexedPaths) {
+    if (!indexed.has(path) || !linked.has(path)) {
+      findings.push({
+        severity: "error",
+        area: "seo",
+        message: `${path} is in the 1 Dec 2026 discovered-not-indexed set but missing from the sitemap or guide index`,
+      });
+    }
+  }
+  for (const file of [
+    "app/page.tsx",
+    "app/about/page.tsx",
+    "app/contact/page.tsx",
+    "components/site/SiteFooter.tsx",
+  ]) {
+    const source = readFileSync(join(process.cwd(), file), "utf8");
+    if (!source.includes("<CrawlIndex")) {
+      findings.push({
+        severity: "error",
+        area: "seo",
+        message: `${file} must render CrawlIndex so Google can reach uncrawled guides from pages it already fetches`,
+      });
+    }
   }
   if (!siteIdentity.phoneDisplay.includes("500-1955")) {
     findings.push({
