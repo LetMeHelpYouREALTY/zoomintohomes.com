@@ -33,6 +33,13 @@ export const indexablePaths = [
 
 export type IndexablePath = (typeof indexablePaths)[number];
 
+/**
+ * Sitemap lastmod. Bump only when indexable page content or internal links change.
+ * A fresh Date() on every request makes lastmod untrustworthy, so Google ignores it.
+ * 1 Dec 2026: in-content links added for the GSC "Discovered - currently not indexed" set.
+ */
+export const SITEMAP_LAST_MODIFIED = "2026-12-01T16:00:00.000Z";
+
 export function absoluteUrl(path: string = "/"): string {
   if (path === "/" || path === "") {
     return SITE_ORIGIN;

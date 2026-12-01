@@ -1,6 +1,28 @@
 # Google Search Console setup — zoomintohomes.com
 
-Site prep in this repo (as of Aug 17, 2026). Verification and property creation happen in Google’s UI.
+Site prep in this repo. Verification and property creation happen in Google’s UI.
+
+## Discovered — currently not indexed (1 Dec 2026 export)
+
+Coverage export through 26 Nov 2026: **2 pages indexed**, **29 not indexed**. The drilldown for **Discovered - currently not indexed** is 19 URLs. Last crawled is blank on every row, so Google has the URLs and has not fetched them. Live checks the same day: each URL returns **200**, `index, follow`, and a self canonical. They are already in `sitemap.xml`.
+
+Twelve of the 19 are in the homepage HTML (header, body, or help line). These seven were only linked from other uncrawled pages:
+
+- `/accessibility-features`
+- `/clark-county-disabled-veteran-property-tax-exemption`
+- `/henderson`
+- `/referral-partners/one-pager`
+- `/security-policy`
+- `/summerlin`
+- `/va-sha-grant-nevada`
+
+`CrawlIndex` lists all 19 in the main content of `/`, `/about`, and `/contact`, and lists the seven (plus `/glossary` and `/examples/feature-sheet`) in the footer of every page. Sitemap `lastmod` is `2026-12-01` via `SITEMAP_LAST_MODIFIED` instead of `new Date()` on each request.
+
+After this deploy, in Google Search Console:
+
+1. Submit `https://www.zoomintohomes.com/sitemap.xml` again.
+2. URL inspection → Request indexing on `https://www.zoomintohomes.com/`, then on `/about` and `/contact`.
+3. Request indexing on the seven URLs above. The report will not move until Google fetches them.
 
 ## Current indexing status (Aug 17, 2026 live check)
 

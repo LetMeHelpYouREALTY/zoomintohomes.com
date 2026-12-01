@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CrawlIndex from "@/components/site/CrawlIndex";
 import HeadingImage from "@/components/site/HeadingImage";
 import PageSeoSections from "@/components/site/PageSeoSections";
 import TourHero from "@/components/site/TourHero";
@@ -98,6 +99,7 @@ export default function HomePage() {
           <Link href="/referral-partners">For hospitals and care teams</Link>
           <Link href="/contact">Request a call</Link>
         </nav>
+        <CrawlIndex placement="article" />
         <PageSeoSections page="home" slot="closing" related={related} />
       </div>
     </article>

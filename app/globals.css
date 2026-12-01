@@ -608,6 +608,58 @@ main :is(a, button, input, select, textarea, summary, [tabindex]):focus-visible 
   font-weight: 600;
 }
 
+.crawl-index {
+  margin: 2rem 0;
+}
+
+.crawl-index h2 {
+  margin-bottom: 0.75rem;
+}
+
+.crawl-index h3 {
+  margin: 0 0 0.4rem;
+  font-size: 1.05rem;
+}
+
+.crawl-index ul {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.crawl-index li {
+  margin: 0 0 0.35rem;
+}
+
+.crawl-index-groups {
+  display: grid;
+  gap: 1.25rem;
+}
+
+@media (min-width: 48rem) {
+  .crawl-index-groups {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.crawl-index-footer {
+  margin: 0.5rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgb(247 243 235 / 0.25);
+}
+
+.crawl-index-footer h2,
+.crawl-index-footer h3 {
+  color: var(--bg);
+}
+
+.crawl-index-footer h2 {
+  font-size: 1.2rem;
+}
+
+.crawl-index-footer h3 {
+  font-size: 1rem;
+}
+
 @keyframes tour-rise {
   from {
     opacity: 0;
