@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/neighborhoods/north-las-vegas' },
   title: "North Las Vegas Real Estate | Affordable Homes",
   description:
-    "Find affordable North Las Vegas homes with Dr. Jan Duffy, REALTOR®. She helps first-time buyers and investors. Median price $385K. Call (702) 500-1955.",
+    "Find affordable North Las Vegas homes with Dr. Jan Duffy, REALTOR®. She helps first-time buyers and investors. $408,000 Nov 2026 median. Call (702) 500-1955.",
   keywords: [
     "North Las Vegas real estate",
     "North Las Vegas homes for sale",
@@ -26,7 +26,7 @@ const faqSchema = {
       name: "What is the current median home price in North Las Vegas?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "As of January 2026, North Las Vegas' median home price is $385,000—the most affordable in the Las Vegas Valley. First-time buyers can find homes starting in the $320,000s, while new construction ranges from $380,000 to $550,000.",
+        text: "Zooming in on November 2026: the City of North Las Vegas had a $408,000 median sale price, down 4.0% from November 2025, 133 closed sales and 974 active listings (Rechat market data). Zooming out, the Southern Nevada single-family median was $476,000 (Las Vegas REALTORS®).",
       },
     },
     {
@@ -83,26 +83,27 @@ export default function NorthLasVegasPage() {
           {/* Market Stats */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">
             <h2 className="text-2xl font-bold mb-8 text-center">
-              North Las Vegas Market | January 2026
+              North Las Vegas by the Numbers | November 2026
             </h2>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-400 mb-1">$385,000</div>
-                <div className="text-slate-300 text-sm">Median Home Price</div>
+                <div className="text-3xl font-bold text-blue-400 mb-1">$408,000</div>
+                <div className="text-slate-300 text-sm">Nov 2026 median</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">32 Days</div>
-                <div className="text-slate-300 text-sm">Avg. Days on Market</div>
+                <div className="text-3xl font-bold text-green-400 mb-1">133</div>
+                <div className="text-slate-300 text-sm">Sales closed</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold mb-1">892</div>
-                <div className="text-slate-300 text-sm">Active Listings</div>
+                <div className="text-3xl font-bold  mb-1">974</div>
+                <div className="text-slate-300 text-sm">Active listings</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-green-400 mb-1">+3.2%</div>
-                <div className="text-slate-300 text-sm">YoY Appreciation</div>
+                <div className="text-3xl font-bold text-amber-300 mb-1">-4.0%</div>
+                <div className="text-slate-300 text-sm">Change from Nov 2025</div>
               </div>
             </div>
+            <p className="text-slate-400 text-xs text-center mt-6">The City of North Las Vegas · Rechat market data · November 2026</p>
           </section>
 
           {/* Main Content */}
@@ -274,11 +275,7 @@ export default function NorthLasVegasPage() {
               </div>
 
               <p className="mt-8">
-                The current market shows <strong>892 active listings</strong> with homes averaging
-                <strong> 32 days on market</strong>—slightly longer than the valley average, giving
-                buyers more time to make informed decisions. Year-over-year appreciation of <strong>3.2%</strong>
-                is more modest than luxury markets but represents solid, sustainable growth. Investors
-                find particularly strong opportunities here, with rental yields often exceeding 6%.
+                Here is the City of North Las Vegas in November 2026: a $408,000 median sale price, down 4.0% from November 2025, 133 sales closed and 974 homes for sale (Rechat market data). Southern Nevada's supply reached nearly seven months, up from five a year earlier (Las Vegas REALTORS®).
               </p>
               <p>
                 Working with Dr. Jan Duffy in North Las Vegas means
@@ -303,9 +300,7 @@ export default function NorthLasVegasPage() {
                   What is the current median home price in North Las Vegas?
                 </h3>
                 <p className="text-slate-600">
-                  As of January 2026, North Las Vegas' median home price is $385,000—the most affordable
-                  in the Las Vegas Valley. First-time buyers can find homes starting in the $320,000s,
-                  while new construction ranges from $380,000 to $550,000.
+                  Zooming in on November 2026: the City of North Las Vegas had a $408,000 median sale price, down 4.0% from November 2025, 133 closed sales and 974 active listings (Rechat market data). Zooming out, the Southern Nevada single-family median was $476,000 (Las Vegas REALTORS®).
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
@@ -362,7 +357,7 @@ export default function NorthLasVegasPage() {
             </p>
           </section>
         </div>
-        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: January 2026</div>
+        <div className="text-center text-sm text-slate-500 mt-8">Last Updated: December 30, 2026</div>
       </div>
     </>
   );
