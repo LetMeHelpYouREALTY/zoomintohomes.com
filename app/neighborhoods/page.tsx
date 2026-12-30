@@ -25,25 +25,25 @@ const neighborhoods = [
     priceChange: "+6.8%",
     description: "Premier master-planned community with parks, trails, and nearby public schools",
     highlights: ["150+ Parks", "Nearby Schools", "Red Rock Views", "Downtown Summerlin"],
-    bestFor: "Families, professionals, outdoor enthusiasts",
+    bestFor: "Professionals, outdoor enthusiasts, trail users",
   },
   {
     name: "Henderson",
     slug: "henderson",
     medianPrice: "$485,000",
     priceChange: "+5.1%",
-    description: "Nevada's second-largest city known for safety, schools, and parks, trails, and master-planned amenities",
+    description: "Nevada's second-largest city known for parks, trails, and master-planned amenities",
     highlights: ["Established Streets", "Nearby Schools", "Lake Las Vegas", "Green Valley"],
-    bestFor: "Families, retirees, commuters",
+    bestFor: "Commuters, retirees, park users",
   },
   {
     name: "Green Valley",
     slug: "green-valley",
     medianPrice: "$520,000",
     priceChange: "+4.8%",
-    description: "Established Henderson community with mature landscaping and excellent amenities",
+    description: "Henderson community with mature landscaping and golf courses",
     highlights: ["Golf Courses", "Walking Trails", "The District", "Mature Trees"],
-    bestFor: "Established families, golfers, professionals",
+    bestFor: "Golfers, professionals, buyers who want mature trees",
   },
   {
     name: "The Ridges",
@@ -61,7 +61,7 @@ const neighborhoods = [
     priceChange: "+7.2%",
     description: "Master-planned luxury community with championship golf and mountain views",
     highlights: ["Golf Community", "Guard-Gated", "Mountain Views", "Luxury Amenities"],
-    bestFor: "Golfers, luxury buyers, families",
+    bestFor: "Golfers, luxury buyers",
   },
   {
     name: "North Las Vegas",
@@ -86,9 +86,9 @@ const neighborhoods = [
     slug: "centennial-hills",
     medianPrice: "$495,000",
     priceChange: "+4.8%",
-    description: "Northwest Las Vegas community with mountain proximity and family amenities",
+    description: "Northwest Las Vegas community with mountain proximity, parks and shopping",
     highlights: ["Mountain Access", "Parks", "Shopping", "Trail Access"],
-    bestFor: "Families, outdoor lovers, professionals",
+    bestFor: "Outdoor lovers, professionals",
   },
   {
     name: "Inspirada",
@@ -97,7 +97,7 @@ const neighborhoods = [
     priceChange: "+5.0%",
     description: "Henderson master-planned community with resort-style living and modern homes",
     highlights: ["Resort Pools", "Walking Trails", "New Construction", "Nearby Schools"],
-    bestFor: "Families, active adults, new home buyers",
+    bestFor: "New home buyers, pool and trail users",
   },
   {
     name: "Mountains Edge",
@@ -106,7 +106,7 @@ const neighborhoods = [
     priceChange: "+4.5%",
     description: "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: ["Mountain Views", "Parks", "Growing Area", "Affordable Luxury"],
-    bestFor: "Families, commuters, value-seekers",
+    bestFor: "Commuters, value-seekers",
   },
 ];
 
@@ -156,21 +156,6 @@ export default function NeighborhoodsPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-slate-50 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Every Las Vegas neighborhood has its own personality. Whether you want the
-                community parks of Summerlin, the established charm of Green Valley, or the
-                luxury of The Ridges, I'll help you find the community that matches your lifestyle.
-                That's the Dr. Jan Duffy difference—personalized guidance backed
-                by local expertise."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* Neighborhood Services */}
           <section className="mb-16 bg-slate-900 text-white rounded-2xl p-8 md:p-12 max-w-5xl mx-auto">

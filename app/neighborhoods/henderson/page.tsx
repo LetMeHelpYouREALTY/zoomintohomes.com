@@ -21,7 +21,7 @@ const neighborhoodSchema = {
   "@context": "https://schema.org",
   "@type": "Place",
   name: "Henderson, Nevada",
-  description: "Nevada's second-largest city known for safety, schools, and master-planned communities",
+  description: "Nevada's second-largest city known for parks, golf and master-planned communities",
   geo: {
     "@type": "GeoCoordinates",
     latitude: "36.0395",
@@ -43,10 +43,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "How safe is Henderson compared to Las Vegas?",
+      name: "Where can I find Henderson crime data?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Henderson consistently ranks as one of highly ranked places to live. It has been named the highly ranked Nevada city and frequently appears in national 'Best Places to Live' rankings for its established residential streets and community amenities and trail access.",
+        text: "Crime data is public. See the Henderson Police Department's crime map.",
       },
     },
     {
@@ -134,14 +134,12 @@ export default function HendersonPage() {
                 and Dr. Jan Duffy brings unmatched expertise to every transaction.
               </p>
               <p>
-                What sets Henderson apart? Start with safety. Henderson consistently ranks as one of America's
-                largest cities, with crime data published online by Henderson Police. The city's
-                schools, established residential streets, and community-oriented atmosphere create an environment where
-                families thrive. Add in the fact that Nevada has no state income tax, and you understand why
+                Henderson is one of Nevada's largest cities. Crime data is public: see the Henderson
+                Police crime map. The city has parks, recreation centers and community events. Add in the fact that Nevada has no state income tax, and you understand why
                 so many Californians are making Henderson their new home.
               </p>
               <p>
-                The Henderson real estate market offers remarkable diversity. From the established tree-lined
+                The Henderson real estate market offers remarkable diversity. From the mature tree-lined
                 streets of <strong>Green Valley</strong> to the resort-style amenities of <strong>Inspirada</strong>,
                 from the luxury estates of <strong>MacDonald Highlands</strong> to the waterfront properties at
                 <strong> Lake Las Vegas</strong>—Henderson has a community for every lifestyle and budget.
@@ -155,22 +153,20 @@ export default function HendersonPage() {
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Shield className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Highly Ranked City</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Crime Data You Can Check</h4>
                   </div>
                   <p className="text-slate-600">
-                    Henderson has been named the highly ranked Nevada city and consistently ranks among America's
-                    largest cities. The Henderson Police Department's community policing approach and
-                    active neighborhood watch programs contribute to exceptionally established residential streets that give
-                    families peace of mind.
+                    Crime data is public. See the Henderson Police Department's crime map for any
+                    address you are considering.
                   </p>
                 </div>
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Family-First Community</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Parks and Recreation</h4>
                   </div>
                   <p className="text-slate-600">
-                    Henderson is designed for families. The city operates over 60 parks, multiple recreation
+                    The city operates over 60 parks, multiple recreation
                     centers, and hundreds of youth programs. The Henderson Libraries system is award-winning,
                     and community events throughout the year—from the Henderson Farmers Market to the annual
                     Heritage Parade—bring neighbors together.
@@ -303,20 +299,6 @@ export default function HendersonPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Henderson offers something for everyone—condos, single-story homes, and 4+ bedroom floor plans.
-                As a REALTOR® in real estate since 1983, I help clients cut through the options and find
-                the community that fits their lifestyle. There's a reason Henderson keeps winning 'Best Places
-                to Live' awards."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
@@ -336,12 +318,10 @@ export default function HendersonPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  How safe is Henderson compared to Las Vegas?
+                  Where can I find Henderson crime data?
                 </h3>
                 <p className="text-slate-600">
-                  Henderson consistently ranks as one of highly ranked places to live. It has been named the
-                  highly ranked Nevada city and frequently appears in national "Best Places to Live" rankings
-                  for its established residential streets and community amenities and trail access.
+                  Crime data is public. See the Henderson Police Department&apos;s crime map.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

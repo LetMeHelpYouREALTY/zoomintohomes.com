@@ -7,13 +7,13 @@ export const metadata: Metadata = {
   alternates: { canonical: '/neighborhoods/centennial-hills' },
   title: "Centennial Hills Real Estate | Las Vegas Homes",
   description:
-    "Find Centennial Hills homes with Dr. Jan Duffy, REALTOR®. She specializes in this established northwest community. Median price $495K. Call (702) 500-1955.",
+    "Find Centennial Hills homes with Dr. Jan Duffy, REALTOR®. She specializes in this northwest Las Vegas community. Median price $495K. Call (702) 500-1955.",
   keywords: [
     "Centennial Hills real estate",
     "Centennial Hills homes for sale",
     "Centennial Hills Las Vegas",
     "northwest Las Vegas real estate",
-    "family homes Las Vegas",
+    "Centennial Hills Park homes",
   ],
 };
 
@@ -31,10 +31,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "Is Centennial Hills a good family neighborhood?",
+      name: "What is near Centennial Hills?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes, Centennial Hills is one of Las Vegas's best family neighborhoods with nearby public schools, streets, multiple parks including Centennial Hills Park, and convenient shopping at Centennial Center.",
+        text: "Centennial Hills has nearby public schools (check zoning with CCSD), multiple parks including Centennial Hills Park, and shopping at Centennial Center.",
       },
     },
     {
@@ -109,15 +109,13 @@ export default function CentennialHillsPage() {
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Centennial Hills: Northwest Las Vegas's Established Family Community
+                Centennial Hills: Northwest Las Vegas Homes With Mature Landscaping
               </h2>
               <p>
-                <strong>Centennial Hills</strong> represents the best of established northwest Las Vegas
-                living. While newer communities like Skye Canyon attract attention, Centennial Hills
-                offers something they can't: older neighborhoods with proven schools, established
-                landscaping, and a genuine sense of community built over nearly two decades.
-                <strong>Dr. Jan Duffy</strong> helps families discover why
-                Centennial Hills remains one of the valley's most desirable addresses.
+                <strong>Centennial Hills</strong> is in northwest Las Vegas, with neighborhoods built over
+                nearly two decades. Compared with newer communities like Skye Canyon, Centennial Hills
+                has older homes, mature landscaping and Centennial Hills Park.
+                <strong>Dr. Jan Duffy</strong> helps buyers compare streets, lots and commute times here.
               </p>
               <p>
                 The community's appeal starts with location. Positioned at the base of the mountains
@@ -128,8 +126,8 @@ export default function CentennialHillsPage() {
               </p>
               <p>
                 <strong>Dr. Jan Duffy</strong> has represented
-                Centennial Hills families since the community's earliest phases. Dr. Jan Duffy knows
-                which streets offer the best mountain views, which school zones are most sought-after,
+                Centennial Hills buyers and sellers since the community's earliest phases. Dr. Jan Duffy knows
+                which streets offer the best mountain views, which schools serve each street,
                 and which HOAs maintain their communities to the highest standards. This deep local
                 knowledge, combined with the Dr. Jan Duffy\'s commitment to client service, ensures Centennial
                 Hills buyers and sellers receive exceptional representation.
@@ -141,11 +139,10 @@ export default function CentennialHillsPage() {
                 <div className="bg-slate-50 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-blue-600 mr-3" />
-                    <h4 className="font-bold text-slate-900 text-lg">Established Family Community</h4>
+                    <h4 className="font-bold text-slate-900 text-lg">Parks and Community Events</h4>
                   </div>
                   <p className="text-slate-600">
-                    Centennial Hills has matured into a true community where neighbors know each other
-                    and families put down roots. The area features multiple established parks including
+                    Centennial Hills has mature landscaping and older homes. The area features multiple parks including
                     the popular Centennial Hills Park, community events throughout the year, and the
                     kind of neighborhood stability that creates lifelong friendships and strong property values.
                   </p>
@@ -284,27 +281,12 @@ export default function CentennialHillsPage() {
                 partnering with agents who understand the community's evolution and can identify
                 properties that represent genuine value. Dr. Jan Duffy helps buyers look beyond
                 surface features to evaluate factors that matter long-term: construction quality,
-                lot positioning, HOA health, and school quality. That expertise translates into
+                lot positioning, HOA health, and commute times. That expertise translates into
                 better purchase decisions and stronger long-term investments.
               </p>
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Centennial Hills offers something newer communities are still building: a genuine
-                sense of community. The schools have track records, the neighbors have history, and
-                the landscaping is mature. As a REALTOR® in real estate since 1983, I help families
-                see beyond the shiny new construction to communities that have proven their value
-                over time."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy, REALTOR®
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
@@ -324,11 +306,11 @@ export default function CentennialHillsPage() {
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">
                 <h3 className="font-bold text-slate-900 mb-2">
-                  Is Centennial Hills a good family neighborhood?
+                  What is near Centennial Hills?
                 </h3>
                 <p className="text-slate-600">
-                  Yes, Centennial Hills is one of Las Vegas's best family neighborhoods with
-                  nearby public schools, streets, multiple parks including Centennial Hills
+                  Centennial Hills has
+                  nearby public schools (check zoning with CCSD), streets, multiple parks including Centennial Hills
                   Park, and convenient shopping at Centennial Center.
                 </p>
               </div>
@@ -362,7 +344,7 @@ export default function CentennialHillsPage() {
             </h2>
             <p className="text-xl text-blue-100 mb-8">
               Contact Dr. Jan Duffy, your Centennial Hills expert,
-              for guidance in this established family community.
+              for guidance in Centennial Hills.
             </p>
             <a
               href="tel:+17025001955"

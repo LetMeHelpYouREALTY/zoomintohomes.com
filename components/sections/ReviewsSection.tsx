@@ -14,40 +14,12 @@ export interface Review {
 }
 
 // Default reviews
-export const defaultReviews: Review[] = [
-  {
-    id: 1,
-    name: "Tom Sanders",
-    location: "Las Vegas, NV",
-    rating: 5,
-    text: "Dr. Duffy made our home buying experience seamless. Her knowledge of the Las Vegas market is unmatched, and she guided us through every step with professionalism and care.",
-    image: "/Image/person1.jpeg",
-    date: "2025-11-15",
-  },
-  {
-    id: 2,
-    name: "Vitor Palmer",
-    location: "Henderson, NV",
-    rating: 5,
-    text: "We couldn't be happier with our new home! The entire process was smooth, and Dr. Duffy's attention to detail and negotiation skills saved us thousands. Highly recommend!",
-    image: "/Image/person_2-min.jpg",
-    date: "2025-10-22",
-  },
-  {
-    id: 3,
-    name: "Emily Rodriguez",
-    location: "Summerlin, NV",
-    rating: 5,
-    text: "As first-time homebuyers, we were nervous about the process. Dr. Duffy patiently explained everything and helped us find the perfect home in our budget. Thank you!",
-    image: "/Image/person_4-min.jpg",
-    date: "2025-09-08",
-  },
-];
+export const defaultReviews: Review[] = [];
 
 // Aggregate rating stats
 export const aggregateRating = {
-  ratingValue: 5.0,
-  reviewCount: 50,
+  ratingValue: 4.9,
+  reviewCount: 51,
   bestRating: 5,
   worstRating: 1,
 };
@@ -79,7 +51,9 @@ export default function ReviewsSection({
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-slate-900 mb-4">
             {title}
           </h2>
-          <p className="text-xl text-slate-600 max-w-3xl mx-auto">{subtitle}</p>
+          {reviews.length > 0 && (
+            <p className="text-xl text-slate-600 max-w-3xl mx-auto">{subtitle}</p>
+          )}
           {/* Aggregate Rating Display */}
           <div className="flex items-center justify-center gap-2 mt-4">
             <div className="flex">
@@ -98,11 +72,12 @@ export default function ReviewsSection({
               {aggregateRating.ratingValue.toFixed(1)}
             </span>
             <span className="text-slate-600">
-              ({aggregateRating.reviewCount} Realtor.com reviews)
+              ({aggregateRating.reviewCount} Realtor.com reviews, December 2026)
             </span>
           </div>
         </div>
 
+        {reviews.length > 0 && (
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {reviews.map((review) => (
             <div
@@ -156,6 +131,7 @@ export default function ReviewsSection({
             </div>
           ))}
         </div>
+        )}
 
         {/* Google Reviews CTA */}
         <div className="text-center mt-12">
